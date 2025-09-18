@@ -1,0 +1,448 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #EAE3CC;
+}
+@font-face{
+    font-family: 'bold';
+    src: url(MontaguSlab_24pt-Bold.ttf);
+}
+@font-face{
+    font-family: 'light';
+    src: url(MontaguSlab_24pt-Light.ttf);
+}
+@font-face{
+    font-family: 'medium';
+    src: url(MontaguSlab_24pt-Medium.ttf);
+}
+@font-face{
+    font-family: 'regular';
+    src: url(MontaguSlab_24pt-Regular.ttf);
+}
+
+header{
+    min-height: 30px;
+    width: 100%;
+    background-color: #4A3323;
+    z-index: 999;
+    font-family: 'regular';
+    box-shadow: 0 0 18px 0 black;
+    position: fixed;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 6%;
+}
+.navlink{
+    flex: 1;
+    text-align: right;
+}
+.navlink ul li{
+    list-style: none;
+    display: inline-block;
+    font-family: 'regular';
+    position: relative;
+    padding: 8px 15px;
+}
+.navlink ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: large;
+    min-height: 5vh;
+    /* transition: 0.1s ease-in; */
+}
+.navlink ul li span{
+    color: #EAE3CC;
+    font-family: 'medium';
+}
+.navlink ul li a:hover{
+    color: #EAE3CC;
+    transition: 0.001s;
+    /* display: block; */
+}
+nav .logo{
+    color: #FAD243;
+    font-size: 4vw;
+    text-shadow: 
+        -0.1vw -0.1vw 0px #000,  
+        0.1vw -0.1vw 0px #000,
+        -0.1vw 0.1vw 0px #000,
+        0.1vw 0.1vw 0px #000;
+    /* font-size: 5.5vh; */
+}
+
+
+
+.foto img{
+    width: 100%;
+    max-height: 10%;
+    position: relative;
+    box-shadow: 0 0 18px 0 black;
+    z-index: -1;
+    margin-top: 100px;
+}
+.brief{
+    padding: 8% 8%;
+}
+.brief span{
+    font-size:  3.5vw;
+    font-family: 'regular';
+}
+.brief p{
+    font-family: 'light';
+    font-size: 2.5vw;
+    text-align: justify;
+    margin-top: 1%;
+}
+.promo{
+    align-items: center;
+    background-image: url(background\ nasgor.png);
+    background-size: 100%;
+    background-position-y: center; 
+    width: 100%;
+    margin-top: 0%;
+    /* min-height: 30px; */
+    display: flex;
+    margin:0;
+    padding:0;
+
+    position: relative;
+    /* width: 75%;  */
+    margin: auto; 
+  
+}
+#kedua{
+    background-image: url(dimsum\ 1.png);
+}
+#ketiga{
+    background-image: url(Group\ 35.jpg);
+}
+#keempat{
+    background-image: url(Group\ 36.jpg);
+    
+}
+#kelima{
+    background-image: url(Group\ 37.jpg);
+    /* background-color: lime; */
+}
+.Note{
+    text-align: center;
+    font-family: 'light';
+    font-size: 2.5vw;
+    padding: 0% 0% 8% 0%;
+}
+.Weekend{
+    font-family: 'bold';
+    font-size: 4vw;
+    text-align: center;
+    width: 100%;
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+.promo img{
+    width: 30%;
+    margin: 6% 8%;
+    border-radius: 10%;  
+    /* box-shadow: 0 0 18px 0 black; */
+}
+.info-nasgor{
+    font-family: 'medium';
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* margin-left: 6%; */
+    width: 30%;
+    margin: 6% 8%;
+    font-size: 2.5vw;
+    justify-content: center;
+    line-height: 0px;
+    /* background-color: aqua; */
+}
+.info-nasgor p{
+    margin-top: 7px;
+}
+/*.promo .nasgor{
+    margin-left: 10%;
+} */
+.info-nasgor button{
+    border: none;
+    border-radius: 0.7vw;
+    font-family: 'medium';
+    font-size: 2.5vw;
+    color: #EAE3CC;
+    background-color: #4A3323;
+    width: 50%;
+    padding: 2% 1%;
+    margin: auto;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.magelangan{
+    font-family: 'bold';
+    margin-bottom: 10%;
+    font-size: 3vw;
+    /* margin-top: 0%; */
+}
+.info-nasgor button:hover{
+    background-color: #EAE3CC;
+    color: #4A3323;
+    text-decoration: underline;
+}
+
+
+
+footer{
+    min-height: 100%;
+    width: 100%;
+    background-color: #4A3323;
+    color: white;
+    font-family: 'regular';
+    margin: 0; 
+    margin-top: -1.5%;
+    /* max-height: 300px; */
+}
+.luar{
+    display:flex;
+    padding-top: 2%;
+}
+.kiri p{
+    padding-top: 3.5%;
+    padding-left: 10%;
+    font-size: 2vw;
+    margin-bottom: 2%;
+}
+.kiri{
+    width: 40%;
+    padding-left: 2%;
+}
+.kanan{
+    padding-top: 1.5%;
+    font-size: 2vw;
+    margin-left: 10%;
+    /* margin-left: 50%; */
+    /* transform: translate(-50%); */
+}
+.kanan a{
+    color: white;
+}
+.kanan a:hover{
+    color: #FAD243;
+}
+.kanan p{
+    text-align: left;
+    display: flex;
+    align-items: end;
+}
+.sosmed a img{
+    width: 10%;
+    padding-left: 5px;
+    padding-top: 0%;
+}
+.sosmed a img:hover{
+    filter: opacity(70%);
+}
+#facebook, .wa{
+    padding-left: 9.5%;
+}
+#insta, #twt{
+    padding-left: 2%;
+}
+#whatsapp{
+    width: 45%;
+    padding-top: 9%;
+}
+.wa img{
+    padding-top: 2%;
+}
+#lokasi{
+    width: 60%;
+}
+#logo-bawah{
+    color: #FAD243;
+    text-shadow: 
+        -0.1vw -0.1vw 0px #000,  
+        0.1vw -0.1vw 0px #000,
+        -0.1vw 0.1vw 0px #000,
+        0.1vw 0.1vw 0px #000;
+    font-family: 'regular';
+    font-size: 4vw;
+    text-align: right;
+    padding-left: 44%;
+
+}
+.bawah p{
+    font-family: 'regular';
+    font-size: 1.3vw;
+    text-align: center;
+    margin: 0;
+    padding-top: 0.5%;
+    padding-bottom: 2%;
+}
+
+@media (max-width:880px){
+    .navlink ul li{
+        padding: 8px 8px;
+    }
+    .foto img{
+        margin-top: 12%;
+    }
+}
+.burger{
+    display: none;
+}
+@media (max-width:821px){
+    .foto img{
+        margin-top: 9%;
+    }
+    .navlink ul li{
+        display: block;
+        padding: 8px 5px;
+    }
+    .navlink ul li a:hover{
+        color: #4A3323;
+        transition: 0.001s;
+    }
+    .navlink ul li span{
+        color: #4A3323;
+    }
+    .navlink ul li a{
+        font-size: 3vw;
+        min-height: 2vh;
+    }
+    .navlink{
+        position: absolute;
+        background-color: #c7b9a5;
+        height: 1000vh;
+        width: 100%;
+        max-width: 50%; /*atur atur lagi*/
+        top: 0;
+        right: -50%;
+        text-align: left;
+        /* z-index: 2; */
+        transition: 0.5s ease-in;
+        display: flex;
+        /* border: black; */
+    }
+    nav .logo{
+        /* margin-top: 2.7vh; */
+        font-size: 4vw;
+        margin-bottom: 0%;
+    }
+    .navlink ul{
+        padding: 30px;
+        margin-top: 30%;
+    }
+    .burger{
+        display: block;
+        height: 30px;
+        width: 30px;
+        /* margin-left: auto; */
+        position: relative;
+        cursor: pointer;
+    }
+    .burger span{
+        height: 7%;
+        width: 40%; 
+        background-color: #EAE3CC;
+        border-radius: 10px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        transition: 0.3s ease; 
+    }
+    .navlink.active{
+        right: 0;
+    }
+    .burger span:nth-child(1){
+        top: 30%;
+    }
+    .burger span:nth-child(3){
+        top: 70%;
+    }
+    .burger.active span:nth-child(1){
+        top: 50%;
+        width: 50%;
+        background-color: #4A3323;
+        transition: 0.5s;
+        transform: translate(-50%,-50%) rotate(45deg);
+    }
+    .burger.active span:nth-child(2){
+        opacity: 0;
+        transition: 0.5s;
+    }
+    .burger.active span:nth-child(3){
+        top: 50%;
+        width: 50%;
+        transition: 0.5s;
+        background-color: #4A3323;
+        transform: translate(-50%,-50%) rotate(-45deg);
+    }
+}
+@media (max-width:650px){
+
+    .info-nasgor button{
+        margin-top: 4px;
+    }
+    .foto img{
+        margin-top: 11%;
+    }
+    #insta, #twt{
+        padding-left: 1%;
+    }
+    .kanan{
+        padding-top: 2%;
+    }
+    .kiri{
+        padding-top: 0.4%;
+    }
+}
+@media (max-width:470px){
+
+    .foto img{
+        margin-top: 13.5%;
+    }
+    .info-nasgor p{
+        margin-top: 2%;
+    }
+    .sosmed a img{
+        padding-top: 1%;
+    }
+    #insta, #twt{
+        padding-left: 0.5%;
+    }
+    .kiri p{
+        margin-bottom: 0px;
+    }
+    .bawah{
+        padding-top: 0%;
+    }
+}
+
+@media (max-width: 400px){
+    .wa{
+        margin-top: 0%;
+    }
+
+}
+@media (max-width: 350px){
+    .kiri{
+        padding-top: 1%;
+    }
+    #insta, #twt{
+        margin-left: -1px;
+    }
+    .kanan{
+        padding-top: 2.5%;
+    }
+
+}
+@media (max-width: 300px){
+    .foto img{
+        margin-top: 17%;
+    }
+}
